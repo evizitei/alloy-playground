@@ -1,5 +1,7 @@
-sig FsObject {}
-sig Dir in FsObject {}
-sig File in FsObject {}
+abstract sig FsObject {}
+sig Dir extends FsObject {}
+some sig File extends FsObject {}
+
+one sig Root extends Dir {}
 
 run example {}
